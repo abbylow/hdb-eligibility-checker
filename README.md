@@ -14,7 +14,7 @@ No login, no database — stateless computation only.
 
 ## How it was built
 
-This project was generated using the **[Ralph Loop](https://github.com/getralph/ralph)** plugin for Claude Code. Ralph Loop drives Claude through a structured agentic loop:
+This project was generated using the **[Ralph Loop](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop)** plugin for Claude Code. Ralph Loop drives Claude through a structured agentic loop:
 
 ```
 PROMPT.md → Planner → Generator → Evaluator → repeat until done
