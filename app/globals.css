@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0.003 256);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0.003 256);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0.003 256);
+    --primary: oklch(0.145 0.003 256);
+    --primary-foreground: oklch(1 0 0);
+    --secondary: oklch(0.967 0.003 264);
+    --secondary-foreground: oklch(0.145 0.003 256);
+    --muted: oklch(0.967 0.003 264);
+    --muted-foreground: oklch(0.554 0.023 264);
+    --accent: oklch(0.967 0.003 264);
+    --accent-foreground: oklch(0.145 0.003 256);
+    --destructive: oklch(0.577 0.245 27.325);
+    --destructive-foreground: oklch(1 0 0);
+    --border: oklch(0.929 0.006 264);
+    --input: oklch(0.929 0.006 264);
+    --ring: oklch(0.929 0.006 264);
+    --radius: 0.375rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

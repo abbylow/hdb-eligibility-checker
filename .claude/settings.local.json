@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(ralph-loop:ralph-loop)",
+      "Bash(npx create-next-app@latest *)",
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Skill(run)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(curl -s -X POST http://localhost:3000/api/check-eligibility -H 'Content-Type: application/json' -d '{ *)",
+      "Bash(python3 -m json.tool)",
+      "WebFetch(domain:www.hdb.gov.sg)",
+      "WebSearch",
+      "WebFetch(domain:www.99.co)",
+      "WebFetch(domain:www.mynicehome.gov.sg)",
+      "WebFetch(domain:www.shadcn.io)",
+      "WebFetch(domain:shadcn.io)",
+      "Bash(curl -s \"https://www.shadcn.io/r/starry-night.json\")",
+      "Bash(curl -s \"https://www.shadcn.io/r/themes/starry-night.json\")",
+      "Bash(curl -s \"https://ui.shadcn.com/r/themes/starry-night.json\")",
+      "Bash(gh api *)",
+      "Bash(python3 -c \"import json,sys; t=json.load\\(sys.stdin\\); [print\\(x['path']\\) for x in t.get\\('tree',[]\\) if any\\(x['path'].endswith\\(e\\) for e in ['.css','.ts','.astro']\\) and 'node_modules' not in x['path']]\")",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(kill 26037)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)"
+    ]
+  }
+}
